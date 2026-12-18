@@ -1,4 +1,4 @@
-# Quiz Constructor
+﻿# Quiz Constructor
 
 
 
@@ -130,7 +130,7 @@ python -m venv .venv
 
 
 
-`ghcr.io/aylanll/quiz-constructor-server:latest`
+`ghcr.io/aylanall/quiz-constructor-server:latest`
 
 
 
@@ -140,7 +140,7 @@ python -m venv .venv
 
 ```bash
 
-docker pull ghcr.io/aylanll/quiz-constructor-server:latest
+docker pull ghcr.io/aylanall/quiz-constructor-server:latest
 
 ```
 
@@ -152,7 +152,7 @@ docker pull ghcr.io/aylanll/quiz-constructor-server:latest
 
 ```bash
 
-docker run -d --name quiz-constructor -p 8000:8000 -v quiz\_constructor\_data:/data ghcr.io/aylanll/quiz-constructor-server:latest
+docker run -d --name quiz-constructor -p 8000:8000 -v quiz\_constructor\_data:/data ghcr.io/aylanall/quiz-constructor-server:latest
 
 ```
 
@@ -181,4 +181,5 @@ GitHub Actions автоматически запускает тесты при �
 \- документация публикуется в GitHub Pages;
 
 \- Docker-образ публикуется в GitHub Container Registry (GHCR).
+
 
